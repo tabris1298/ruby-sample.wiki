@@ -33,6 +33,7 @@ s.valid_encoding # => false
 ```
 
 #### 文字オブジェクトの解釈する文字コードを指定して文字コード変換する
+iso-8859-15と解釈した後にutf-8に文字コード変換する
 ```
 byte="\xA4"
 char = byte.encode("utf-8","iso-8859-15")
