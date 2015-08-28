@@ -39,6 +39,7 @@ byte="\xA4"
 char = byte.encode("utf-8","iso-8859-15")
 ```
 
+下記は２つとも同じ
 ```
 text = bytes.encode(to, from)
 text = bytes.dup.force_encoding(from).encode(to)
