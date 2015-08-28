@@ -1,4 +1,13 @@
 ## Encoding
+### encode vs force_encoding
+http://tmtms.hatenablog.com/entry/20120812/ruby_encoding
+
+* **String#encode**  
+文字列を指定したエンコーディングに変換した文字列を生成して返します。
+
+* **String#force_encoding**  
+文字列のバイト列はそのままでエンコーディングを変更します。
+encode と異なり文字列オブジェクトのエンコーディングを変更する破壊的メソッドです。
 
 #### 文字オブジェクトの文字コードに互換性を確認
 **compatible?(obj1, obj2) -> Encoding | nil**
@@ -23,14 +32,12 @@ s = "\xa4".force_encoding("utf-8")
 s.valid_encoding # => false
 ```
 
-### encode vs force_encoding
-http://tmtms.hatenablog.com/entry/20120812/ruby_encoding
+#### 文字オブジェクトの解釈する文字コードを指定して文字コード変換する
+```
+byte="\xA4"
+char = byte.encode("utf-8","iso-8859-15")
+```
 
-* **String#encode**  
-文字列を指定したエンコーディングに変換した文字列を生成して返します。
 
-* **String#force_encoding**  
-文字列のバイト列はそのままでエンコーディングを変更します。
-encode と異なり文字列オブジェクトのエンコーディングを変更する破壊的メソッドです。
 
 
