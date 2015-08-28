@@ -1,5 +1,5 @@
 ## Encoding
-### encode vs force_encoding
+### encode VS force_encoding
 http://tmtms.hatenablog.com/entry/20120812/ruby_encoding
 
 * **String#encode**  
