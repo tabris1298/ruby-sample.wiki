@@ -31,7 +31,8 @@ end
 sequence(3, 5, 1){|y| puts y} # => 1 6 11
 ```
 ### Enumerator
-
+```
+enumerator = 3.times
+enumerator.each{|x| print x}
 ```
 
-```
