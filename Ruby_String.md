@@ -44,6 +44,12 @@ char = byte.encode("utf-8","iso-8859-15")
 text = bytes.encode(to, from)
 text = bytes.dup.force_encoding(from).encode(to)
 ```
+#### 文字コード名からEncodingオブジェクトを取得
+```
+encoding = Encoding.find("utf-8")
+```
+
+
 
 
 
