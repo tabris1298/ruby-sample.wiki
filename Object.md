@@ -1,5 +1,3 @@
-# Object
-
 #### オブジェクトIDの確認
 ```
 o.object_id
