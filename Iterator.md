@@ -23,14 +23,13 @@
 def sequence(n, m, c)
   i = 0
   while(i < n)
-    yield m*i + c
+    yield m*i + c if block_given?
     i += 1
   end
 end
 
 sequence(3, 5, 1){|y| puts y} # => 1 6 11
 ```
-
 ### Enumerator
 
 ```
