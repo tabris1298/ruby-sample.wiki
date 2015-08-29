@@ -1,4 +1,6 @@
 # Ruby Wiki
 
-* [[String|String]]
+* [[Stringオブジェクト|String]]
+* [[Rangeオブジェクト|Range]]
+
 
