@@ -16,6 +16,23 @@ p s # => "Rub"
 p t # => "Jav"
 ```
 
+#### オブジェクトのクラス名を確認
+```
+o.class
+```
+
+#### オブジェクトの親クラス名を確認
+```
+o.superclass
+```
+#### オブジェクトがあるサブクラスのインスタンスかを確認
+```
+x = 1
+x.instance_of? Fixnum # => false
+x.instance_of? Numeric # => false
+x.is_a? Fixnum # => true
+x.is_a? Integer # => true
+```
 #### オブジェクトIDの確認
 ```
 o.object_id
