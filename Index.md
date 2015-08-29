@@ -4,4 +4,6 @@
 * [[String|String]]
 * [[Range|Range]]
 
+* [[イテレータ|Iterator]]
+
 
