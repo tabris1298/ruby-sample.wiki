@@ -48,6 +48,12 @@ text = bytes.dup.force_encoding(from).encode(to)
 ```
 encoding = Encoding.find("utf-8")
 ```
+### Encodingオブジェクト一覧を取得
+
+```
+Encoding.list　#=> 配列で返却
+Encoding.name_list #=> エンコーディング文字列の配列を返却
+```
 
 
 
