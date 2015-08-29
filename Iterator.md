@@ -31,17 +31,18 @@ end
 sequence(3, 5, 1){|y| puts y} # => 1 6 11
 ```
 ### Enumerator
-```
-enumerator = [1,2,3].each
-p enumerator.next # => 1
-p enumerator.next # => 2
-p enumerator.next # => 3
-```
-
+/
 #### with_index
 ```
 p ["a","b","c"].map.with_index {|v, i| v + i.to_s } #=> ["a0", "b1", "c2"]
 p [2,1,0].find.with_index {|v, i| v == i }  #=> 1
 ```
 
+#### 外部イテレータ
+```
+enumerator = [1,2,3].each
+p enumerator.next # => 1
+p enumerator.next # => 2
+p enumerator.next # => 3
+```
 
